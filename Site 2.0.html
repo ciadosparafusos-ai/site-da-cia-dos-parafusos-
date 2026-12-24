@@ -1,0 +1,541 @@
+<!-- index.html -->
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cia dos Parafusos | Parafusos, Ferramentas e Materiais de Construção em Campos dos Goytacazes</title>
+  <meta name="description" content="Cia dos Parafusos em Campos dos Goytacazes: parafusos, ferramentas, ferragens, elétrica, hidráulica e adesivos. Entrega em toda Campos e WhatsApp (22) 99842-3007.">
+  <meta name="theme-color" content="#F26522">
+
+  <!-- Favicon usando sua logo.png -->
+  <link rel="icon" type="image/png" href="logo.png">
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: { sans: ['Inter', 'system-ui', 'sans-serif'] },
+          colors: { brand: { orange: '#F26522', dark: '#D9531A' } }
+        }
+      }
+    }
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "HardwareStore",
+    "name": "Cia dos Parafusos",
+    "description": "Loja de parafusos, ferramentas, ferragens e materiais de construção em Campos dos Goytacazes/RJ.",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Rua Carlos Lacerda, nº 139",
+      "addressLocality": "Campos dos Goytacazes",
+      "addressRegion": "RJ",
+      "postalCode": "28015-000",
+      "addressCountry": "BR"
+    },
+    "telephone": "+5522998423007",
+    "openingHours": ["Mo-Fr 08:00-18:00", "Sa 08:00-13:00"],
+    "areaServed": { "@type": "City", "name": "Campos dos Goytacazes" },
+    "priceRange": "$$"
+  }
+  </script>
+</head>
+<body class="bg-white text-gray-900 font-sans antialiased">
+
+  <!-- ================= SVG LOGO SÍMBOLO (EMBUTIDO) ================= -->
+  <!-- Ajustes finais: text y="55" (letras acima da elipse com segurança), ry="75" (faixa fina) -->
+  <svg width="0" height="0" aria-hidden="true" style="position:absolute;overflow:hidden">
+    <symbol id="cpa-logo" viewBox="0 0 610 300">
+      <defs>
+        <linearGradient id="cpaMetal" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0"    stop-color="#cfd6dc"/>
+          <stop offset="0.10" stop-color="#ffffff"/>
+          <stop offset="0.30" stop-color="#cbd3da"/>
+          <stop offset="0.50" stop-color="#98a2ab"/>
+          <stop offset="0.64" stop-color="#f6f8fa"/>
+          <stop offset="0.80" stop-color="#aab4bc"/>
+          <stop offset="1"    stop-color="#6c7680"/>
+        </linearGradient>
+        <linearGradient id="cpaHead" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0"    stop-color="#e8edf1"/>
+          <stop offset="0.12" stop-color="#ffffff"/>
+          <stop offset="0.45" stop-color="#b9c2ca"/>
+          <stop offset="0.70" stop-color="#eef1f4"/>
+          <stop offset="1"    stop-color="#8e98a2"/>
+        </linearGradient>
+      </defs>
+
+      <!-- Wordmark laranja -->
+      <text x="305" y="55" text-anchor="middle" textLength="528" lengthAdjust="spacingAndGlyphs"
+            font-family="Inter, 'Arial Black', Arial, Helvetica, sans-serif" font-weight="900"
+            font-size="54" fill="#F26522">CIA DOS PARAFUSOS</text>
+
+      <!-- Elipse laranja -->
+      <ellipse cx="305" cy="190" rx="197" ry="75" fill="none" stroke="#F26522" stroke-width="15"/>
+
+      <!-- Parafuso -->
+      <g transform="translate(-14,0)">
+        <path d="M258,164 L268,170.7 L278,165.3 L288,170 L298,164.7 L308,171.3 L318,166 L328,172.7 L338,167.3 L348,174 L358,168.7 L368,175.3 L378,170 L388,176.7 L398,171.3 L408,178 L418,172.7 L428,179.3 L438,174 L456,190 L438,204 L428,198.7 L418,205.3 L408,200 L398,206.7 L388,201.3 L378,208 L368,202.7 L358,209.3 L348,204 L338,210.7 L328,205.3 L318,212 L308,206.7 L298,213.3 L288,208 L278,214.7 L268,209.3 L258,216 Z"
+              fill="url(#cpaMetal)" stroke="#8b95a0" stroke-width="1.2" stroke-linejoin="round"/>
+        <rect x="216" y="164" width="42" height="52" fill="url(#cpaMetal)" stroke="#8b95a0" stroke-width="1.2"/>
+        <polygon points="188,164 198,154 216,154 216,226 198,226 188,216"
+                 fill="url(#cpaHead)" stroke="#8b95a0" stroke-width="1.5" stroke-linejoin="round"/>
+        <polygon points="188,164 198,154 198,226 188,216" fill="#ffffff" opacity="0.35"/>
+        <line x1="198" y1="154" x2="198" y2="226" stroke="#8b95a0" stroke-width="1" opacity="0.75"/>
+      </g>
+    </symbol>
+  </svg>
+
+  <!-- ================= BOTÃO FLUTUANTE WHATSAPP ================= -->
+  <!-- Link corrigido: "orçamento" com acento correto -->
+  <a href="https://wa.me/5522998423007?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20gostaria%20de%20fazer%20um%20or%C3%A7amento."
+     target="_blank" rel="noopener noreferrer"
+     aria-label="Falar no WhatsApp com a Cia dos Parafusos"
+     class="fixed bottom-5 right-5 z-50 flex items-center gap-2 bg-brand-orange hover:bg-brand-dark text-white font-bold px-4 py-3 rounded-full shadow-2xl border-2 border-white transition-all hover:scale-105">
+    <svg class="w-5 h-5 fill-current" viewBox="0 0 24 22" aria-hidden="true">
+      <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/>
+    </svg>
+    <span class="hidden sm:inline text-sm">Fale no WhatsApp</span>
+  </a>
+
+  <!-- ================= CABEÇALHO ================= -->
+  <header class="bg-white border-b border-gray-200 sticky top-0 z-40">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-20 gap-4">
+        <a href="#" class="flex items-center shrink-0" aria-label="Cia dos Parafusos - Início">
+          <svg viewBox="0 0 610 300" class="h-auto w-full max-w-24 inline-block" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Cia dos Parafusos">
+            <use href="#cpa-logo"/>
+          </svg>
+        </a>
+        <nav class="hidden md:flex items-center gap-7">
+          <a href="#departamentos" class="text-gray-800 hover:text-brand-orange font-semibold text-sm transition-colors">Categorias</a>
+          <a href="#diferenciais" class="text-gray-800 hover:text-brand-orange font-semibold text-sm transition-colors">Diferenciais</a>
+          <a href="#localizacao" class="text-gray-800 hover:text-brand-orange font-semibold text-sm transition-colors">Localização</a>
+          <a href="#contato" class="text-gray-800 hover:text-brand-orange font-semibold text-sm transition-colors">Contato</a>
+        </nav>
+        <div class="hidden md:block">
+          <a href="https://wa.me/5522998423007?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20gostaria%20de%20fazer%20um%20or%C3%A9%20C%C3%B3mputo."
+             target="_blank" rel="noopener noreferrer"
+             class="inline-flex items-center gap-2 bg-brand-orange hover:bg-brand-dark text-white text-sm font-bold px-5 py-2.5 rounded-xl shadow-sm transition-colors">
+            Pedir Orçamento no WhatsApp
+          </a>
+        </div>
+        <button id="menuBtn" type="button"
+                class="md:hidden inline-flex items-center justify-center p-2 rounded-lg text-gray-800 hover:bg-gray-100 focus:outline-none focus:ring-2 focus:ring-brand-orange"
+                aria-label="Abrir menu" aria-controls="mobileMenu" aria-expanded="false">
+          <svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 7h16M4 12h16M4 17h16"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+    <div id="mobileMenu" class="hidden md:hidden border-t border-gray-100 bg-white px-4 py-4 space-y-3 shadow-lg">
+      <a href="#departamentos" class="block text-gray-800 hover:text-brand-orange font-semibold py-1">Categorias</a>
+      <a href="#diferenciais" class="block text-gray-800 hover:text-brand-orange font-semibold py-1">Diferenciais</a>
+      <a href="#localizacao" class="block text-gray-800 hover:text-brand-orange font-semibold py-1">Localização</a>
+      <a href="#contato" class="block text-gray-800 hover:text-brand-orange font-semibold py-1">Contato</a>
+      <a href="https://wa.me/5522998423007?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20gostaria%20de%20fazer%20um%20or%C3%A9%20C%C3%B3mputo."
+         target="_blank" rel="noopener noreferrer"
+         class="block text-center bg-brand-orange hover:bg-brand-dark text-white font-bold px-4 py-3 rounded-xl mt-2">
+        Pedir Orçamento no WhatsApp
+      </a>
+    </div>
+  </header>
+
+  <!-- ================= HERO ================= -->
+  <section class="bg-gradient-to-b from-orange-50/60 via-white to-white py-16 sm:py-24 lg:py-28">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid lg:grid-cols-12 gap-10 items-center">
+        <div class="lg:col-span-8">
+          <span class="inline-flex items-center gap-2 bg-orange-100 text-brand-dark text-xs sm:text-sm font-bold px-3.5 py-1.5 rounded-full mb-5">
+            <span class="w-2 h-2 rounded-full bg-brand-orange"></span>
+            Loja física em Campos dos Goytacazes • Entrega em toda a cidade
+          </span>
+          <h1 class="text-4xl sm:text-5xl lg:text-6xl font-black text-gray-900 leading-[1.1] tracking-tight mb-6">
+            Do parafuso específico ao material completo —
+            <span class="text-brand-orange">com entrega em toda Campos</span>
+          </h1>
+          <!-- Destaque: Ano e Missão -->
+          <p class="text-gray-600 text-sm mb-8 max-w-3xl">
+            <span class="font-bold text-brand-orange text-lg">Desde 1997</span> — <span class="text-gray-600">Nossa missão: trazer soluções para você</span>
+          </p>
+          <p class="text-lg sm:text-xl text-gray-600 leading-relaxed mb-8 max-w-3xl">
+            Estoque completo para profissionais da construção e reparos domésticos.
+            Orçamento rápido pelo WhatsApp e entrega na obra ou em casa.
+          </p>
+          <div class="flex flex-col sm:flex-row gap-3 sm:gap-4">
+            <a href="https://wa.me/5522998423007?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20gostaria%20de%20fazer%20um%20or%C3%A7amento."
+               target="_blank" rel="noopener noreferrer"
+               class="inline-flex items-center justify-center gap-2 bg-brand-orange hover:bg-brand-dark text-white text-base sm:text-lg font-bold px-7 py-4 rounded-xl shadow-lg shadow-orange-500/20 transition-all hover:-translate-y-0.5">
+              <svg class="w-5 h-5 fill-current" viewBox="0 0 24 22" aria-hidden="true">
+                <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/>
+              </svg>
+              Fazer Orçamento no WhatsApp
+            </a>
+            <a href="#departamentos"
+               class="inline-flex items-center justify-center gap-2 bg-white hover:bg-gray-50 text-gray-900 border-2 border-gray-900 font-bold px-7 py-4 rounded-xl transition-colors">
+              Ver Categorias ↓
+            </a>
+          </div>
+          <div class="mt-8 flex flex-wrap gap-x-6 gap-y-2 text-sm text-gray-600 font-medium">
+            <span>✓ Retirada rápida no balcão</span>
+            <span>✓ Entrega na obra ou em casa</span>
+            <span>✓ Atendimento a profissionais e empresas</span>
+          </div>
+        </div>
+
+        <div class="lg:col-span-4">
+          <div class="bg-gray-900 text-white rounded-2xl p-6 sm:p-8 shadow-xl border-b-4 border-brand-orange">
+            <p class="text-brand-orange font-bold text-sm uppercase tracking-wider mb-2">Atendimento direto</p>
+            <p class="text-3xl font-black mb-1">(22) 99842-3007</p>
+            <p class="text-gray-300 text-sm mb-6">Mande sua lista ou foto da peça pelo WhatsApp.</p>
+            <div class="space-y-3 text-sm border-t border-gray-700 pt-5">
+              <p class="text-gray-200"><span class="text-brand-orange font-bold">Endereço:</span> Rua Carlos Lacerda, nº 139 — Campos dos Goytacazes/RJ</p>
+              <p class="text-gray-200"><span class="text-brand-orange font-bold">Horário:</span> Seg a Sex 08:00–18:00 | Sáb 08:00–13:00</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Seção Diferenciais -->
+  <section id="diferenciais" class="py-16 sm:py-20 bg-gray-50 border-y border-gray-100">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-2xl mx-auto mb-12">
+        <p class="text-brand-orange font-bold text-sm uppercase tracking-wider mb-2">Diferenciais da Loja</p>
+        <h2 class="text-3xl sm:text-4xl font-black text-gray-900">Agilidade para quem precisa resolver rápido</h2>
+      </div>
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+        <article class="bg-white rounded-2xl p-6 border border-gray-200 hover:border-brand-orange hover:shadow-lg transition-all">
+          <div class="w-12 h-12 rounded-xl bg-orange-100 text-brand-orange flex items-center justify-center mb-4 font-black text-xl">01</div>
+          <h3 class="text-lg font-bold mb-2">Entrega em toda Campos</h3>
+          <p class="text-gray-600 text-sm leading-relaxed">Receba seus materiais direto na obra ou em casa com agilidade.</p>
+        </article>
+        <article class="bg-white rounded-2xl p-6 border border-gray-200 hover:border-brand-orange hover:shadow-lg transition-all">
+          <div class="w-12 h-12 rounded-xl bg-orange-100 text-brand-orange flex items-center justify-center mb-4 font-black text-xl">02</div>
+          <h3 class="text-lg font-bold mb-2">Variedade Completa</h3>
+          <p class="text-gray-600 text-sm leading-relaxed">Peças difíceis de achar e medidas variadas em um só lugar.</p>
+        </article>
+        <article class="bg-white rounded-2xl p-6 border border-gray-200 hover:border-brand-orange hover:shadow-lg transition-all">
+          <div class="w-12 h-12 rounded-xl bg-orange-100 text-brand-orange flex items-center justify-center mb-4 font-black text-xl">03</div>
+          <h3 class="text-lg font-bold mb-2">Orçamento Rápido pelo WhatsApp</h3>
+          <p class="text-gray-600 text-sm leading-relaxed">Mande sua lista ou a foto da peça e retornamos rápido com disponibilidade e preço.</p>
+        </article>
+        <article class="bg-white rounded-2xl p-6 border border-gray-200 hover:border-brand-orange hover:shadow-lg transition-all">
+          <div class="w-12 h-12 rounded-xl bg-orange-100 text-brand-orange flex items-center justify-center mb-4 font-black text-xl">04</div>
+          <h3 class="text-lg font-bold mb-2">Atendimento Especializado</h3>
+          <p class="text-gray-600 text-sm leading-relaxed">Equipe que entende do assunto para indicar a fixação ou ferramenta certa.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Seção Departamentos -->
+  <section id="departamentos" class="py-16 sm:py-24 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-2xl mx-auto mb-12">
+        <p class="text-brand-orange font-bold text-sm uppercase tracking-wider mb-2">Nossos Departamentos</p>
+        <h2 class="text-3xl sm:text-4xl font-black text-gray-900 mb-3">Encontre o que precisa em um só lugar</h2>
+        <p class="text-gray-600">Clique em consultar e fale direto com nossa equipe pelo WhatsApp.</p>
+      </div>
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        <article class="bg-gray-50 rounded-2xl p-6 border border-gray-200 flex flex-col justify-between hover:shadow-lg hover:border-brand-orange transition-all">
+          <div>
+            <div class="w-12 h-12 rounded-xl bg-brand-orange text-white flex items-center justify-center mb-4">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 3v18m0-18l4 4m-4-4L8 7m12 5H4m16 0l-4 4m4-4l-4-4"/></svg>
+            </div>
+            <h3 class="text-xl font-extrabold text-gray-900 mb-2">Parafusos &amp; Buchas</h3>
+            <p class="text-gray-600 text-sm leading-relaxed mb-5">Parafusos de todas as medidas, porcas, arruelas, barras roscadas e buchas de fixação.</p>
+          </div>
+          <a href="https://wa.me/5522998423007?text=Ol%C3%A1!%20Gostaria%20de%20consultar%20disponibilidade%20em%3A%20Parafusos%20%26%20Buchas"
+             target="_blank" rel="noopener noreferrer"
+             class="inline-flex items-center justify-center bg-gray-900 hover:bg-brand-orange text-white font-bold text-sm px-4 py-2.5 rounded-lg transition-colors">Consultar</a>
+        </article>
+        <article class="bg-gray-50 rounded-2xl p-6 border border-gray-200 flex flex-col justify-between hover:shadow-lg hover:border-brand-orange transition-all">
+          <div>
+            <div class="w-12 h-12 rounded-xl bg-brand-orange text-white flex items-center justify-center mb-4">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M14.7 6.3a4 4 0 00-5.4 5.4L4 17l3 3 5.3-5.3a4 4 0 005.4-5.4l-2.5 2.5-2.2-2.2 2.5-2.5z"/></svg>
+            </div>
+            <h3 class="text-xl font-extrabold text-gray-900 mb-2">Ferramentas</h3>
+            <p class="text-gray-600 text-sm leading-relaxed mb-5">Ferramentas manuais e elétricas, brocas, discos de corte e equipamentos de medição.</p>
+          </div>
+          <a href="https://wa.me/5522998423007?text=Ol%C3%A1!%20Gostaria%20de%20consultar%20disponibilidade%20em%3A%20Ferramentas"
+             target="_blank" rel="noopener noreferrer"
+             class="inline-flex items-center justify-center bg-gray-900 hover:bg-brand-orange text-white font-bold text-sm px-4 py-2.5 rounded-lg transition-colors">Consultar</a>
+        </article>
+        <article class="bg-gray-50 rounded-2xl p-6 border border-gray-200 flex flex-col justify-between hover:shadow-lg hover:border-brand-orange transition-all">
+          <div>
+            <div class="w-12 h-12 rounded-xl bg-brand-orange text-white flex items-center justify-center mb-4">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13 2L3 14h7l-1 8 10-12h-7l1-8z"/></svg>
+            </div>
+            <h3 class="text-xl font-extrabold text-gray-900 mb-2">Elétrica &amp; Hidráulica</h3>
+            <p class="text-gray-600 text-sm leading-relaxed mb-5">Fios, cabos, disjuntores, tomadas, tubos, conexões e registros.</p>
+          </div>
+          <a href="https://wa.me/5522998423007?text=Ol%C3%A1!%20Gostaria%20de%20consultar%20disponibilidade%20em%3A%20El%C3%A9trica%20%26%20Hidr%C3%A1ulica"
+             target="_blank" rel="noopener noreferrer"
+             class="inline-flex items-center justify-center bg-gray-900 hover:bg-brand-orange text-white font-bold text-sm px-4 py-2.5 rounded-lg transition-colors">Consultar</a>
+        </article>
+        <article class="bg-gray-50 rounded-2xl p-6 border border-gray-200 flex flex-col justify-between hover:shadow-lg hover:border-brand-orange transition-all">
+          <div>
+            <div class="w-12 h-12 rounded-xl bg-brand-orange text-white flex items-center justify-center mb-4">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10"/></svg>
+            </div>
+            <h3 class="text-xl font-extrabold text-gray-900 mb-2">Adesivos &amp; Selantes</h3>
+            <p class="text-gray-600 text-sm leading-relaxed mb-5">Colas técnicas, fitas dupla face, silicones, PU e impermeabilizantes.</p>
+          </div>
+          <a href="https://wa.me/5522998423007?text=Ol%C3%A1!%20Gostaria%20de%20consultar%20disponibilidade%20em%3A%20Adesivos%20%26%20Selantes"
+             target="_blank" rel="noopener noreferrer"
+             class="inline-flex items-center justify-center bg-gray-900 hover:bg-brand-orange text-white font-bold text-sm px-4 py-2.5 rounded-lg transition-colors">Consultar</a>
+        </article>
+        <article class="bg-gray-50 rounded-2xl p-6 border border-gray-200 flex flex-col justify-between hover:shadow-lg hover:border-brand-orange transition-all">
+          <div>
+            <div class="w-12 h-12 rounded-xl bg-brand-orange text-white flex items-center justify-center mb-4">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"/></svg>
+            </div>
+            <h3 class="text-xl font-extrabold text-gray-900 mb-2">Ferragens &amp; Acessórios</h3>
+            <p class="text-gray-600 text-sm leading-relaxed mb-5">Dobradiças, fechaduras, puxadores, cadeados e acessórios para construção.</p>
+          </div>
+          <a href="https://wa.me/5522998423007?text=Ol%C3%A1!%20Gostaria%20de%20consultar%20disponibilidade%20em%3A%20Ferragens%20%26%20Acess%C3%B3rios"
+             target="_blank" rel="noopener noreferrer"
+             class="inline-flex items-center justify-center bg-gray-900 hover:bg-brand-orange text-white font-bold text-sm px-4 py-2.5 rounded-lg transition-colors">Consultar</a>
+        </article>
+        <article class="bg-brand-orange text-white rounded-2xl p-6 flex flex-col justify-between">
+          <div>
+            <p class="text-orange-100 font-bold text-sm uppercase tracking-wider mb-2">Não achou sua peça?</p>
+            <h3 class="text-2xl font-black mb-2">Mande a foto no WhatsApp</h3>
+            <p class="text-orange-50 text-sm leading-relaxed">Envie a foto ou as medidas do parafuso que verificamos o estoque e o valor rapidamente.</p>
+          </div>
+          <a href="https://wa.me/5522998423007?text=Ol%C3%A1!%20Envio%20uma%20foto%20para%20consultar%20se%20voc%C3%AAs%20t%C3%A9m%20a%20pe%C3%A7a."
+             target="_blank" rel="noopener noreferrer"
+             class="mt-5 inline-flex items-center justify-center bg-white text-gray-900 hover:bg-gray-100 font-extrabold text-sm px-4 py-3 rounded-lg transition-colors">Enviar foto no WhatsApp</a>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Seção Depoimentos -->
+  <section id="depoimentos" class="py-16 sm:py-24 bg-gray-50 border-y border-gray-100">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-2xl mx-auto mb-12">
+        <p class="text-brand-orange font-bold text-sm uppercase tracking-wider mb-2">Avaliações reais</p>
+        <h2 class="text-3xl sm:text-4xl font-black text-gray-900">Quem já confia na Cia dos Parafusos</h2>
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <article class="bg-white rounded-2xl p-6 border border-gray-200 shadow-sm">
+          <div class="text-brand-orange text-xl tracking-widest mb-3" aria-label="5 de 5 estrelas">★★★★★</div>
+          <p class="text-gray-700 leading-relaxed mb-5">“Facilidade de encontrar aquelas medidas difíceis de parafuso e rapidez na entrega. Resolvi tudo em uma ida só.”</p>
+          <p class="font-extrabold text-gray-900">Raulisson</p>
+          <p class="text-sm text-gray-500">Cliente em Campos</p>
+        </article>
+        <article class="bg-white rounded-2xl p-6 border border-gray-200 shadow-sm">
+          <div class="text-brand-orange text-xl tracking-widest mb-3" aria-label="5 de 5 estrelas">★★★★★</div>
+          <p class="text-gray-700 leading-relaxed mb-5">“Mandei a lista pelo WhatsApp direto da obra e o orçamento voltou rapidinho. Excelente agilidade.”</p>
+          <p class="font-extrabold text-gray-900">Joel Pedreiro</p>
+          <p class="text-sm text-gray-500">Profissional da Construção</p>
+        </article>
+        <article class="bg-white rounded-2xl p-6 border border-gray-200 shadow-sm">
+          <div class="text-brand-orange text-xl tracking-widest mb-3" aria-label="5 de 5 estrelas">★★★★★</div>
+          <p class="text-gray-700 leading-relaxed mb-5">“Atendimento muito atencioso e variedade de materiais em um só lugar. Recomendo pela praticidade.”</p>
+          <p class="font-extrabold text-gray-900">Horácio da Igreja do Carmo</p>
+          <p class="text-sm text-gray-500">Cliente em Campos</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Seção Localização -->
+  <section id="localizacao" class="py-16 sm:py-24 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid lg:grid-cols-2 gap-10 items-center">
+        <div>
+          <p class="text-brand-orange font-bold text-sm uppercase tracking-wider mb-2">Visite-nos</p>
+          <h2 class="text-3xl sm:text-4xl font-black text-gray-900 mb-4">Rua Carlos Lacerda, nº 139</h2>
+          <p class="text-gray-600 text-lg mb-6">Campos dos Goytacazes, RJ — retirada rápida no balcão e entrega em toda a cidade.</p>
+
+          <div class="space-y-4 bg-gray-50 p-6 rounded-2xl border border-gray-200 mb-6">
+            <div>
+              <p class="text-xs font-bold uppercase tracking-wider text-gray-500">Horário de funcionamento</p>
+              <p class="font-bold text-gray-900 mt-1">Segunda a Sexta-feira, das 08:00 às 18:00</p>
+              <p class="font-bold text-gray-900">Sábado, das 08:00 às 13:00</p>
+            </div>
+            <div class="border-t border-gray-200 pt-4">
+              <p class="text-xs font-bold uppercase tracking-wider text-gray-500">Área de entrega</p>
+              <p class="font-bold text-gray-900 mt-1">Entregamos em toda Campos dos Goytacazes</p>
+            </div>
+            <div class="border-t border-gray-200 pt-4">
+              <p class="text-xs font-bold uppercase tracking-wider text-gray-500">WhatsApp</p>
+              <a href="https://wa.me/5522998423007" target="_blank" rel="noopener noreferrer"
+                 class="font-extrabold text-brand-orange hover:underline text-lg">(22) 99842-3007</a>
+            </div>
+          </div>
+
+          <div class="flex flex-col sm:flex-row gap-3">
+            <a href="https://wa.me/5522998423007?text=Ol%C3%A1!%20Quero%20falar%20com%20a%20Cia%20dos%20Parafusos."
+               target="_blank" rel="noopener noreferrer"
+               class="inline-flex items-center justify-center bg-brand-orange hover:bg-brand-dark text-white font-bold px-6 py-3.5 rounded-xl transition-colors">Chamar no WhatsApp</a>
+            <a href="https://www.google.com/maps/dir/?api=1&destination=Rua+Carlos+Lacerda,+139+-+Campos+dos+Goytacazes+-+RJ"
+               target="_blank" rel="noopener noreferrer"
+               class="inline-flex items-center justify-center bg-gray-900 hover:bg-gray-800 text-white font-bold px-6 py-3.5 rounded-xl transition-colors">Traçar rota no Google Maps</a>
+          </div>
+        </div>
+
+        <div class="rounded-2xl overflow-hidden border border-gray-200 shadow-lg bg-gray-100">
+          <iframe
+            title="Mapa da Cia dos Parafusos - Rua Carlos Lacerda, 139 - Campos dos Goytacazes/RJ"
+            src="https://maps.google.com/maps?q=Rua+Carlos+Lacerda,+139+-+Campos+dos+Goytacazes+-+RJ&t=&z=16&ie=UTF8&iwloc=&output=embed"
+            width="100%" height="420" style="border:0;"
+            allowfullscreen loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade">
+          </iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Seção FAQ -->
+  <section id="faq" class="py-16 sm:py-24 bg-gray-50 border-t border-gray-100">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-10">
+        <p class="text-brand-orange font-bold text-sm uppercase tracking-wider mb-2">Perguntas Frequentes</p>
+        <h2 class="text-3xl sm:text-4xl font-black text-gray-900">Tire suas dúvidas</h2>
+      </div>
+
+      <div class="space-y-3" id="faqContainer">
+        <div class="bg-white rounded-xl border border-gray-200 overflow-hidden">
+          <button type="button" class="faq-btn w-full flex items-center justify-between gap-4 p-5 text-gray-900 font-medium">
+            <span>Como faço para solicitar um orçamento?</span>
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 15l7-7 7 7"/></svg>
+          </button>
+          <div class="faq-content p-4 text-sm text-gray-500 hidden">Solicite pelo WhatsApp ou venha à loja.</div>
+        </div>
+        <div class="bg-white rounded-xl border border-gray-200 overflow-hidden">
+          <button type="button" class="faq-btn w-full flex items-center justify-between gap-4 p-5 text-gray-900 font-medium">
+            <span>Quais formas de pagamento aceitam?</span>
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 15l7-7 7 7"/></svg>
+          </button>
+          <div class="faq-content p-4 text-sm text-gray-500 hidden">Aceitamos cartão, Pix e dinheiro.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= RODAPÉ ================= -->
+  <footer class="bg-gray-800 text-white border-t border-gray-500">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 mb-12">
+        <div class="sm:col-span-2">
+          <a href="#" class="flex items-center gap-2 mb-4">
+            <svg viewBox="0 0 610 300" class="h-12 w-auto" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Cia dos Parafusos">
+              <use href="#cpa-logo"/>
+            </svg>
+            <span class="text-xl font-black">Cia dos Parafusos</span>
+          </a>
+          <p class="text-gray-300 text-sm">Retirada no balcão ou entrega em toda Campos dos Goytacazes. Atendimento de Seg a Sex 08:00–18:00.</p>
+        </div>
+
+        <div>
+          <h4 class="font-bold text-sm uppercase tracking-wider mb-4">Menu Rápido</h4>
+          <ul class="space-y-2 text-sm text-gray-300">
+            <li><a href="#departamentos" class="hover:text-orange-300 transition-colors">Categorias</a></li>
+            <li><a href="#diferenciais" class="hover:text-orange-300 transition-colors">Diferenciais</a></li>
+            <li><a href="#localizacao" class="hover:text-orange-300 transition-colors">Localização</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="font-bold text-sm uppercase tracking-wider mb-4">Contato</h4>
+          <ul class="space-y-2 text-sm text-gray-300">
+            <li>(22) 99842-3007</li>
+            <li>Rua Carlos Lacerda, nº 139</li>
+            <li>campos@ciadoparafusos.com.br</li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="font-bold text-sm uppercase tracking-wider mb-4">Redes Sociais</h4>
+          <div class="space-y-3">
+            <a href="#" class="text-gray-300 hover:text-orange-300 transition-colors">Instagram</a>
+            <a href="#" class="text-gray-300 hover:text-orange-300 transition-colors">Facebook</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="pt-8 border-t border-gray-700 text-center text-xs text-gray-400">
+        <p>2024 Cia dos Parafusos - Todos os direitos reservados.</p>
+        <p>CNPJ: XX.XXX.XXX/0001-XX</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ================= SCRIPTS DE INTERAÇÃO ================= -->
+  <script>
+    // 1. Acordeão FAQ
+    (function () {
+      const faqBtns = document.querySelectorAll('.faq-btn');
+      faqBtns.forEach(btn => {
+        btn.addEventListener('click', () => {
+          const content = btn.nextElementSibling;
+          document.querySelectorAll('.faq-content').forEach(c => c.classList.add('hidden'));
+          document.querySelectorAll('.faq-btn').forEach(b => b.setAttribute('aria-expanded', 'false'));
+          if (!content.classList.contains('hidden')) {
+            content.classList.add('hidden');
+            btn.setAttribute('aria-expanded', 'false');
+          } else {
+            content.classList.remove('hidden');
+            btn.setAttribute('aria-expanded', 'true');
+          }
+        });
+      });
+    })();
+
+    // 2. Menu móvel toggle
+    (function () {
+      const menuBtn = document.getElementById('menuBtn');
+      const mobileMenu = document.getElementById('mobileMenu');
+      if (menuBtn && mobileMenu) {
+        menuBtn.addEventListener('click', () => {
+          const isHidden = mobileMenu.classList.contains('hidden');
+          if (isHidden) {
+            mobileMenu.classList.remove('hidden');
+            menuBtn.setAttribute('aria-expanded', 'true');
+          } else {
+            mobileMenu.classList.add('hidden');
+            menuBtn.setAttribute('aria-expanded', 'false');
+          }
+        });
+        // Fechar ao clicar em um link
+        mobileMenu.querySelectorAll('a').forEach(link => {
+          link.addEventListener('click', () => {
+            mobileMenu.classList.add('hidden');
+            menuBtn.setAttribute('aria-expanded', 'false');
+          });
+        });
+      }
+    })();
+
+    // 3. Rolagem suave paraancoras
+    (function () {
+      document.querySelectorAll('a[href^="#"]:not([href="#"])').forEach(anchor => {
+        anchor.addEventListener('click', function (e) {
+          e.preventDefault();
+          const targetId = this.getAttribute('href');
+          const targetElement = document.querySelector(targetId);
+          if (targetElement) {
+            targetElement.scrollIntoView({ behavior: 'smooth', block: 'start' });
+          }
+        });
+      });
+    })();
+  </script>
+</body>
+</html>
